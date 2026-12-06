@@ -1,0 +1,38 @@
+{
+    "parser": "github",
+    "uid": "github/jcarlini-dot/GammaPBHPlotter",
+    "url": "https://github.com/jcarlini-dot/GammaPBHPlotter",
+    "data": {
+        "doi": [
+            "https://scixplorer.org/abs/2026PhRvD.114j3050C",
+            "https://scixplorer.org/abs/2025arXiv250819335C",
+            "https://ui.adsabs.harvard.edu/abs/2026ascl.soft11013C/abstract"
+        ],
+        "title": "GammaPBHPlotter: Modeling Hawking \u03b3-ray emission from primordial black holes",
+        "url": "https://github.com/jcarlini-dot/GammaPBHPlotter",
+        "name": "GammaPBHPlotter",
+        "full_name": "jcarlini-dot/GammaPBHPlotter",
+        "html_url": "https://github.com/jcarlini-dot/GammaPBHPlotter",
+        "description": "GammaPBHPlotter is a Python-coded software designed to simulate, display, and record the Hawking gamma-ray differential spectra per unit time of low-mass (10\u00b9\u2074-10\u00b9\u2078 g) primordial black holes in MeV\u207b\u00b9s\u207b\u00b9. These spectra include direct hawking radiation, secondary decay, final state bremsstrahlung radiation, and inflight positron annihilation.",
+        "created_at": "2025-09-05T12:45:47Z",
+        "updated_at": "2025-11-25T06:55:55Z",
+        "clone_url": "https://github.com/jcarlini-dot/GammaPBHPlotter.git",
+        "size": 5162,
+        "language": "Python",
+        "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+        },
+        "owner": {
+            "html_url": "https://github.com/jcarlini-dot",
+            "avatar_url": "https://avatars.githubusercontent.com/u/230560616?v=4",
+            "login": "jcarlini-dot",
+            "type": "User"
+        },
+        "timestamp": "2026-12-06 04:42:36.383045",
+        "avatar": "https://avatars.githubusercontent.com/u/230560616?v=4"
+    }
+}

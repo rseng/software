@@ -1,0 +1,51 @@
+{
+    "parser": "github",
+    "uid": "github/andreicuceu/vega",
+    "url": "https://github.com/andreicuceu/vega",
+    "data": {
+        "doi": [
+            "https://scixplorer.org/abs/2025JCAP...01..124A",
+            "https://scixplorer.org/abs/2025arXiv250915308C",
+            "https://ui.adsabs.harvard.edu/abs/2026ascl.soft11012C/abstract"
+        ],
+        "title": "Vega: Lyman-alpha forest correlation function modeling and analysis",
+        "url": "https://github.com/andreicuceu/vega",
+        "name": "vega",
+        "full_name": "andreicuceu/vega",
+        "html_url": "https://github.com/andreicuceu/vega",
+        "description": "Lyman-alpha forest correlation function modeling and analysis",
+        "created_at": "2020-03-03T15:12:52Z",
+        "updated_at": "2026-11-11T01:11:48Z",
+        "clone_url": "https://github.com/andreicuceu/vega.git",
+        "homepage": "https://vega.readthedocs.io/en/latest/?badge=latest",
+        "size": 23141,
+        "stargazers_count": 13,
+        "watchers_count": 13,
+        "language": "Python",
+        "open_issues_count": 12,
+        "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+        },
+        "subscribers_count": 5,
+        "owner": {
+            "html_url": "https://github.com/andreicuceu",
+            "avatar_url": "https://avatars.githubusercontent.com/u/28951059?v=4",
+            "login": "andreicuceu",
+            "type": "User"
+        },
+        "topics": [
+            "baryon-acoustic-oscillations",
+            "correlation-functions",
+            "cosmology-inference",
+            "cosmology-large-scale-structure",
+            "power-spectra",
+            "lyman-alpha-forest"
+        ],
+        "timestamp": "2026-12-06 04:42:37.175919",
+        "avatar": "https://avatars.githubusercontent.com/u/28951059?v=4"
+    }
+}
