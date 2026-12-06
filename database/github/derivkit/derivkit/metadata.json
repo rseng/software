@@ -1,0 +1,61 @@
+{
+    "parser": "github",
+    "uid": "github/derivkit/derivkit",
+    "url": "https://github.com/derivkit/derivkit",
+    "data": {
+        "doi": [
+            "https://scixplorer.org/abs/2026OJAp....971652R",
+            "https://scixplorer.org/abs/2026arXiv260208078S",
+            "https://ui.adsabs.harvard.edu/abs/2026ascl.soft11022/abstract"
+        ],
+        "title": "DerivKit: Toolkit for stable numerical derivatives",
+        "url": "https://github.com/derivkit/derivkit",
+        "name": "derivkit",
+        "full_name": "derivkit/derivkit",
+        "html_url": "https://github.com/derivkit/derivkit",
+        "description": "DerivKit \u2014 a robust Python toolkit for stable numerical derivatives",
+        "created_at": "2023-12-13T03:28:09Z",
+        "updated_at": "2026-11-07T21:52:06Z",
+        "clone_url": "https://github.com/derivkit/derivkit.git",
+        "homepage": "https://www.derivkit.org",
+        "size": 57917,
+        "stargazers_count": 25,
+        "watchers_count": 25,
+        "language": "Python",
+        "open_issues_count": 11,
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 3,
+        "owner": {
+            "html_url": "https://github.com/derivkit",
+            "avatar_url": "https://avatars.githubusercontent.com/u/233629741?v=4",
+            "login": "derivkit",
+            "type": "Organization"
+        },
+        "topics": [
+            "cosmological-inference",
+            "derivatives",
+            "numerical-methods",
+            "likelihood",
+            "statistics",
+            "dali",
+            "fisher",
+            "forecasting",
+            "astronomy",
+            "cosmology",
+            "fisher-matrix",
+            "inference",
+            "physics",
+            "higher-order-derivatives",
+            "likelihood-approximation",
+            "numerical-analysis"
+        ],
+        "timestamp": "2026-12-06 04:42:28.908179",
+        "avatar": "https://avatars.githubusercontent.com/u/233629741?v=4"
+    }
+}

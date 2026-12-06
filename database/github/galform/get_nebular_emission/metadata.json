@@ -1,0 +1,40 @@
+{
+    "parser": "github",
+    "uid": "github/galform/get_nebular_emission",
+    "url": "https://github.com/galform/get_nebular_emission",
+    "data": {
+        "doi": [
+            "https://scixplorer.org/abs/2022MNRAS.510.1880B",
+            "https://ui.adsabs.harvard.edu/abs/2026ascl.soft11015B/abstract"
+        ],
+        "title": "get_nebular_emission: Nebular emission line luminosities from galaxy properties",
+        "url": "https://github.com/galform/get_nebular_emission",
+        "name": "get_nebular_emission",
+        "full_name": "galform/get_nebular_emission",
+        "html_url": "https://github.com/galform/get_nebular_emission",
+        "description": "Given the metallicity of cold gas, the stellar mass and eitheir the specific star formation or the number of ionizing photons of a galaxy, calculate the intensity of nebular emis sion lines from star forming HII regions.",
+        "created_at": "2021-06-24T14:24:19Z",
+        "updated_at": "2026-09-17T09:59:38Z",
+        "clone_url": "https://github.com/galform/get_nebular_emission.git",
+        "size": 121311,
+        "stargazers_count": 8,
+        "watchers_count": 8,
+        "language": "Python",
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 2,
+        "owner": {
+            "html_url": "https://github.com/galform",
+            "avatar_url": "https://avatars.githubusercontent.com/u/25750433?v=4",
+            "login": "galform",
+            "type": "Organization"
+        },
+        "timestamp": "2026-12-06 04:42:34.700436",
+        "avatar": "https://avatars.githubusercontent.com/u/25750433?v=4"
+    }
+}

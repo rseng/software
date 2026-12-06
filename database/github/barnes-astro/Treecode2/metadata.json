@@ -1,0 +1,39 @@
+{
+    "parser": "github",
+    "uid": "github/barnes-astro/Treecode2",
+    "url": "https://github.com/barnes-astro/Treecode2",
+    "data": {
+        "doi": [
+            "https://scixplorer.org/abs/2026MNRAS.547ag272B",
+            "https://ui.adsabs.harvard.edu/abs/2026ascl.soft11020B/abstract"
+        ],
+        "title": "Treecode2: Oct-tree N-body code with a randomly shifted root cell",
+        "url": "https://github.com/barnes-astro/Treecode2",
+        "name": "Treecode2",
+        "full_name": "barnes-astro/Treecode2",
+        "html_url": "https://github.com/barnes-astro/Treecode2",
+        "description": "Public version of Treecode2 algorithm (preliminary).",
+        "created_at": "2025-12-11T02:07:04Z",
+        "updated_at": "2026-12-02T01:39:53Z",
+        "clone_url": "https://github.com/barnes-astro/Treecode2.git",
+        "size": 162,
+        "stargazers_count": 4,
+        "watchers_count": 4,
+        "language": "C",
+        "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+        },
+        "owner": {
+            "html_url": "https://github.com/barnes-astro",
+            "avatar_url": "https://avatars.githubusercontent.com/u/248997658?v=4",
+            "login": "barnes-astro",
+            "type": "User"
+        },
+        "timestamp": "2026-12-06 04:42:30.568670",
+        "avatar": "https://avatars.githubusercontent.com/u/248997658?v=4"
+    }
+}
