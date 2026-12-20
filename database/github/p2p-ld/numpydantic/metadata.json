@@ -1,0 +1,50 @@
+{
+    "parser": "github",
+    "uid": "github/p2p-ld/numpydantic",
+    "url": "https://github.com/p2p-ld/numpydantic",
+    "data": {
+        "doi": "https://doi.org/10.5281/zenodo.24702394",
+        "name": "numpydantic",
+        "url": "https://github.com/p2p-ld/numpydantic",
+        "full_name": "p2p-ld/numpydantic",
+        "html_url": "https://github.com/p2p-ld/numpydantic",
+        "description": "Type annotations for specifying, validating, and serializing arrays with arbitrary backends in Pydantic (and beyond)",
+        "created_at": "2024-02-02T01:50:57Z",
+        "updated_at": "2026-12-01T01:23:11Z",
+        "clone_url": "https://github.com/p2p-ld/numpydantic.git",
+        "homepage": "https://numpydantic.readthedocs.io/",
+        "size": 1568,
+        "stargazers_count": 150,
+        "watchers_count": 150,
+        "language": "Python",
+        "open_issues_count": 18,
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 4,
+        "owner": {
+            "html_url": "https://github.com/p2p-ld",
+            "avatar_url": "https://avatars.githubusercontent.com/u/135387197?v=4",
+            "login": "p2p-ld",
+            "type": "Organization"
+        },
+        "topics": [
+            "arrays",
+            "dask",
+            "data-modeling",
+            "hdf5",
+            "numpy",
+            "pydantic",
+            "serialization",
+            "validation",
+            "zarr",
+            "pydantic-numpy"
+        ],
+        "timestamp": "2026-12-20 02:43:20.080943",
+        "avatar": "https://avatars.githubusercontent.com/u/135387197?v=4"
+    }
+}
