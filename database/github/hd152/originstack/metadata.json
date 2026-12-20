@@ -1,0 +1,57 @@
+{
+    "parser": "github",
+    "uid": "github/hd152/originstack",
+    "url": "https://github.com/hd152/originstack",
+    "data": {
+        "doi": [],
+        "title": "OriginStack: Calibrated stacking and processing pipeline for smart-telescope astrophotography",
+        "url": "https://github.com/hd152/originstack",
+        "name": "originstack",
+        "full_name": "hd152/originstack",
+        "html_url": "https://github.com/hd152/originstack",
+        "description": "Free, open-source astrophotography stacker for the Celestron Origin, ZWO Seestar S50/S50 Pro and other colour cameras",
+        "created_at": "2026-02-25T03:16:37Z",
+        "updated_at": "2026-11-30T19:06:16Z",
+        "clone_url": "https://github.com/hd152/originstack.git",
+        "homepage": "https://originstack.site/",
+        "size": 170092,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "Python",
+        "open_issues_count": 1,
+        "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+        },
+        "subscribers_count": 1,
+        "owner": {
+            "html_url": "https://github.com/hd152",
+            "avatar_url": "https://avatars.githubusercontent.com/u/35202271?v=4",
+            "login": "hd152",
+            "type": "User"
+        },
+        "topics": [
+            "astronomy",
+            "astrophotography",
+            "celestron-origin",
+            "deep-sky",
+            "desktop-app",
+            "drizzle",
+            "fits",
+            "image-processing",
+            "image-stacking",
+            "plate-solving",
+            "python",
+            "rust",
+            "siril-alternative",
+            "smart-telescope",
+            "windows",
+            "seestar"
+        ],
+        "timestamp": "2026-12-20 02:42:43.820224",
+        "avatar": "https://avatars.githubusercontent.com/u/35202271?v=4"
+    }
+}

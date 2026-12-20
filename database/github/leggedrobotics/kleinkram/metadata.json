@@ -1,0 +1,38 @@
+{
+    "parser": "github",
+    "uid": "github/leggedrobotics/kleinkram",
+    "url": "https://github.com/leggedrobotics/kleinkram",
+    "data": {
+        "doi": "https://doi.org/10.5281/zenodo.23804898",
+        "name": "kleinkram",
+        "url": "https://github.com/leggedrobotics/kleinkram",
+        "full_name": "leggedrobotics/kleinkram",
+        "html_url": "https://github.com/leggedrobotics/kleinkram",
+        "description": "Kleinkram: Open Robotic Data Management",
+        "created_at": "2024-03-25T13:21:53Z",
+        "updated_at": "2026-12-16T17:05:43Z",
+        "clone_url": "https://github.com/leggedrobotics/kleinkram.git",
+        "homepage": "https://kleinkram.dev",
+        "size": 37662,
+        "stargazers_count": 107,
+        "watchers_count": 107,
+        "language": "TypeScript",
+        "open_issues_count": 116,
+        "license": {
+            "key": "other",
+            "name": "Other",
+            "spdx_id": "NOASSERTION",
+            "url": null,
+            "node_id": "MDc6TGljZW5zZTA="
+        },
+        "subscribers_count": 10,
+        "owner": {
+            "html_url": "https://github.com/leggedrobotics",
+            "avatar_url": "https://avatars.githubusercontent.com/u/20533298?v=4",
+            "login": "leggedrobotics",
+            "type": "Organization"
+        },
+        "timestamp": "2026-12-20 02:43:20.644582",
+        "avatar": "https://avatars.githubusercontent.com/u/20533298?v=4"
+    }
+}
