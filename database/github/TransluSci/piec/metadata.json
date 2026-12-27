@@ -1,0 +1,45 @@
+{
+    "parser": "github",
+    "uid": "github/TransluSci/piec",
+    "url": "https://github.com/TransluSci/piec",
+    "data": {
+        "doi": "https://doi.org/10.5281/zenodo.24700600",
+        "name": "piec",
+        "url": "https://github.com/TransluSci/piec",
+        "full_name": "TransluSci/piec",
+        "html_url": "https://github.com/TransluSci/piec",
+        "description": "A Python package for seamless setup and coordination of laboratory instruments, measurements, analysis, and simulation.",
+        "created_at": "2024-10-14T00:18:39Z",
+        "updated_at": "2026-11-06T15:59:25Z",
+        "clone_url": "https://github.com/TransluSci/piec.git",
+        "homepage": "https://piec.readthedocs.io/",
+        "size": 18261,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "Python",
+        "open_issues_count": 26,
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 2,
+        "owner": {
+            "html_url": "https://github.com/TransluSci",
+            "avatar_url": "https://avatars.githubusercontent.com/u/274896702?v=4",
+            "login": "TransluSci",
+            "type": "Organization"
+        },
+        "topics": [
+            "automation",
+            "experimental",
+            "instrumentation",
+            "measurement",
+            "simulation"
+        ],
+        "timestamp": "2026-12-27 03:14:46.448852",
+        "avatar": "https://avatars.githubusercontent.com/u/274896702?v=4"
+    }
+}

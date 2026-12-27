@@ -1,0 +1,28 @@
+{
+    "parser": "github",
+    "uid": "github/mahamadfared1029-spec/scorpionai-atlas-preview",
+    "url": "https://github.com/mahamadfared1029-spec/scorpionai-atlas-preview",
+    "data": {
+        "doi": "10.5281/zenodo.25619671",
+        "name": "scorpionai-atlas-preview",
+        "url": "https://github.com/mahamadfared1029-spec/scorpionai-atlas-preview",
+        "full_name": "mahamadfared1029-spec/scorpionai-atlas-preview",
+        "html_url": "https://github.com/mahamadfared1029-spec/scorpionai-atlas-preview",
+        "description": "ScorpionAI Atlas Academic Research Preview",
+        "created_at": "2026-10-23T15:58:44Z",
+        "updated_at": "2026-12-17T17:00:04Z",
+        "clone_url": "https://github.com/mahamadfared1029-spec/scorpionai-atlas-preview.git",
+        "size": 9161,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "JavaScript",
+        "owner": {
+            "html_url": "https://github.com/mahamadfared1029-spec",
+            "avatar_url": "https://avatars.githubusercontent.com/u/327852127?v=4",
+            "login": "mahamadfared1029-spec",
+            "type": "User"
+        },
+        "timestamp": "2026-12-27 03:15:20.696290",
+        "avatar": "https://avatars.githubusercontent.com/u/327852127?v=4"
+    }
+}
