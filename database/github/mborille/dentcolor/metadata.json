@@ -1,0 +1,39 @@
+{
+    "parser": "github",
+    "uid": "github/mborille/dentcolor",
+    "url": "https://github.com/mborille/dentcolor",
+    "data": {
+        "name": "dentcolor",
+        "url": "https://github.com/mborille/dentcolor",
+        "full_name": "mborille/dentcolor",
+        "html_url": "https://github.com/mborille/dentcolor",
+        "private": false,
+        "description": "Implementa\u00e7\u00e3o CIELAB/sRGB e CIEDE2000 para odontologia est\u00e9tica",
+        "created_at": "2026-08-01T09:51:00Z",
+        "updated_at": "2026-12-25T14:37:47Z",
+        "clone_url": "https://github.com/mborille/dentcolor.git",
+        "homepage": null,
+        "size": 126,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "open_issues_count": 0,
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 0,
+        "owner": {
+            "html_url": "https://github.com/mborille",
+            "avatar_url": "https://avatars.githubusercontent.com/u/208180562?v=4",
+            "login": "mborille",
+            "type": "User"
+        },
+        "topics": [],
+        "timestamp": "2026-12-27 03:15:23.518695",
+        "avatar": "https://avatars.githubusercontent.com/u/208180562?v=4"
+    }
+}

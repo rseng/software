@@ -1,0 +1,44 @@
+{
+    "parser": "github",
+    "uid": "github/vcristiani/galaxy-chop",
+    "url": "https://github.com/vcristiani/galaxy-chop",
+    "data": {
+        "doi": [],
+        "title": "GalaxyChop",
+        "url": "https://github.com/vcristiani/galaxy-chop",
+        "name": "galaxy-chop",
+        "full_name": "vcristiani/galaxy-chop",
+        "html_url": "https://github.com/vcristiani/galaxy-chop",
+        "description": "GalaxyChop is a Python package for the dynamical decomposition of galaxies, which uses clustering techniques to identify their stellar components by grouping star particles according to their normalized binding energy and/or circularity parameters.",
+        "created_at": "2020-09-25T18:54:33Z",
+        "updated_at": "2026-12-22T19:46:39Z",
+        "clone_url": "https://github.com/vcristiani/galaxy-chop.git",
+        "size": 137270,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "Python",
+        "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "subscribers_count": 5,
+        "owner": {
+            "html_url": "https://github.com/vcristiani",
+            "avatar_url": "https://avatars.githubusercontent.com/u/71674820?v=4",
+            "login": "vcristiani",
+            "type": "User"
+        },
+        "topics": [
+            "dynamics",
+            "galaxy",
+            "galaxy-morphology",
+            "kinematics",
+            "stellar-components"
+        ],
+        "timestamp": "2026-12-27 03:14:03.831159",
+        "avatar": "https://avatars.githubusercontent.com/u/71674820?v=4"
+    }
+}
